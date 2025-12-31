@@ -1,0 +1,34 @@
+{
+  "name": "vertex-openai-proxy",
+  "version": "1.0.0",
+  "description": "OpenAI-compatible API endpoint for Google Vertex AI (BYOK)",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "setup": "./setup.sh",
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node examples/test-client.js",
+    "docker:build": "docker build -t vertex-openai-proxy .",
+    "docker:run": "docker-compose up -d",
+    "docker:stop": "docker-compose down",
+    "docker:logs": "docker-compose logs -f"
+  },
+  "keywords": [
+    "openai",
+    "vertex-ai",
+    "google-cloud",
+    "byok",
+    "proxy",
+    "api"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "google-auth-library": "^10.5.0",
+    "openai": "^6.15.0"
+  }
+}
