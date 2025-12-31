@@ -1,6 +1,33 @@
-.env
+# Dependencies
 node_modules/
-.DS_Store
-*.log
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
 gcp-key.json
 .google-credentials.json
+*.pem
+*.key
+
+# Logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Git
+.git/
+.gitignore
+
+# Build artifacts
+dist/
+build/
